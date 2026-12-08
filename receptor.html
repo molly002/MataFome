@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Preciso de alimentos — Mata Fome</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="cabecalho-fixo">
+  <div class="conteiner barra">
+    <a href="index.html" class="marca" aria-label="Mata Fome — página inicial">
+      <img src="logo.png" alt="">
+      <span>Mata Fome</span>
+    </a>
+    <nav>
+      <a href="index.html#como-funciona">Como funciona</a>
+      <a href="index.html#impacto">Impacto</a>
+      <a href="doador.html">Quero doar</a>
+      <a href="receptor.html" aria-current="page">Preciso de alimentos</a>
+      <a href="index.html#depoimentos">Depoimentos</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="espacamento">
+    <div class="conteiner">
+      <a href="index.html" class="voltar">&larr; Voltar para o início</a>
+      <p class="rotulo">Para quem precisa</p>
+      <h1 class="titulo-pagina">Solicitar doações</h1>
+      <p class="discreto introducao">Famílias e instituições cadastradas podem pedir alimentos. Mostramos os doadores disponíveis na sua cidade.</p>
+
+      <form id="formularioSolicitacao" class="formulario" novalidate>
+        <div class="grade">
+          <label>Nome do responsável
+            <input id="nomeResponsavel" maxlength="80" autocomplete="name" placeholder="Nome e sobrenome">
+          </label>
+          <label>CPF do responsável
+            <input id="cpfSolicitacao" data-mascara="cpf" inputmode="numeric" autocomplete="off" placeholder="000.000.000-00">
+          </label>
+          <label>Telefone para contato
+            <input id="telefoneContato" type="tel" data-mascara="telefone" inputmode="tel" autocomplete="tel" placeholder="(41) 99999-9999">
+          </label>
+          <label>Pessoas na família / atendidas
+            <input id="pessoasAtendidas" type="number" inputmode="numeric" min="1" max="10000" value="4">
+          </label>
+          <label>Estado
+            <select id="estadoSolicitacao" class="seletor-estado" data-cidade="cidadeSolicitacao"><option value="">Selecione</option></select>
+          </label>
+          <label>Cidade
+            <select id="cidadeSolicitacao" disabled><option value="">Selecione o estado</option></select>
+          </label>
+          <label class="completo">Endereço (rua e número)
+            <input id="enderecoSolicitacao" maxlength="120" autocomplete="street-address" placeholder="Rua das Flores, 123">
+          </label>
+          <label class="completo">Tipo de alimento (opcional)
+            <input id="alimentoSolicitado" list="listaAlimentos" maxlength="60" placeholder="Ex.: arroz, feijão, leite...">
+            <datalist id="listaAlimentos"></datalist>
+          </label>
+        </div>
+        <button class="botao amarelo" type="submit">Enviar solicitação</button>
+        <p class="mensagem" id="mensagemSolicitacao" role="status"></p>
+      </form>
+
+      <div id="doadoresEncontrados" class="cartoes correspondencias"></div>
+
+      <h2 class="titulo-salvos">Solicitações salvas neste navegador</h2>
+      <div id="listaSolicitacoes" class="cartoes correspondencias"></div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="conteiner rodape-conteudo">
+    <p><strong>Mata Fome</strong> — projeto acadêmico demonstrativo. Solicitações ficam salvas apenas neste navegador.</p>
+    <p>
+      Dados: <a href="https://servicodados.ibge.gov.br/api/docs/localidades" target="_blank" rel="noopener">IBGE</a> ·
+      <a href="https://world.openfoodfacts.org" target="_blank" rel="noopener">Open Food Facts</a>
+    </p>
+  </div>
+</footer>
+
+<script src="comum.js"></script>
+<script src="receptor.js"></script>
+</body>
+</html>

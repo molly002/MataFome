@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Quero doar — Mata Fome</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="cabecalho-fixo">
+  <div class="conteiner barra">
+    <a href="index.html" class="marca" aria-label="Mata Fome — página inicial">
+      <img src="logo.png" alt="">
+      <span>Mata Fome</span>
+    </a>
+    <nav>
+      <a href="index.html#como-funciona">Como funciona</a>
+      <a href="index.html#impacto">Impacto</a>
+      <a href="doador.html" aria-current="page">Quero doar</a>
+      <a href="receptor.html">Preciso de alimentos</a>
+      <a href="index.html#depoimentos">Depoimentos</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="espacamento">
+    <div class="conteiner">
+      <a href="index.html" class="voltar">&larr; Voltar para o início</a>
+      <p class="rotulo">Para quem tem alimentos para doar</p>
+      <h1 class="titulo-pagina">Faça parte da rede</h1>
+      <p class="discreto introducao">Cadastre seu estabelecimento e informe quanto você tem disponível. Instituições e famílias da sua cidade poderão encontrar você.</p>
+
+      <form id="formularioCadastro" class="formulario" novalidate>
+        <div class="grade">
+          <label>Nome do estabelecimento
+            <input id="nomeCadastro" maxlength="80" autocomplete="organization" placeholder="Ex.: Restaurante Sabor da Terra">
+          </label>
+          <label>CPF do responsável
+            <input id="cpfCadastro" data-mascara="cpf" inputmode="numeric" autocomplete="off" placeholder="000.000.000-00">
+          </label>
+          <label>E-mail
+            <input id="emailCadastro" type="email" maxlength="80" autocomplete="email" placeholder="contato@exemplo.com">
+          </label>
+          <label>Telefone
+            <input id="telefoneCadastro" type="tel" data-mascara="telefone" inputmode="tel" autocomplete="tel" placeholder="(41) 99999-9999">
+          </label>
+          <label>Estado
+            <select id="estadoCadastro" class="seletor-estado" data-cidade="cidadeCadastro"><option value="">Selecione</option></select>
+          </label>
+          <label>Cidade
+            <select id="cidadeCadastro" disabled><option value="">Selecione o estado</option></select>
+          </label>
+          <label class="completo">Endereço (rua e número)
+            <input id="enderecoCadastro" maxlength="120" autocomplete="street-address" placeholder="Rua das Flores, 123">
+          </label>
+          <label>Alimentos disponíveis (kg)
+            <input id="quilosCadastro" type="number" inputmode="numeric" min="1" max="100000" value="20">
+          </label>
+          <label>Categoria
+            <select id="categoriaCadastro">
+              <option>Restaurante</option><option>Supermercado</option><option>Produtor rural</option>
+              <option>Padaria</option><option>Outro</option>
+            </select>
+          </label>
+        </div>
+        <button class="botao amarelo" type="submit">Cadastrar</button>
+        <p class="mensagem" id="mensagemCadastro" role="status"></p>
+      </form>
+
+      <h2 class="titulo-salvos">Cadastros salvos neste navegador</h2>
+      <div id="listaCadastros" class="cartoes correspondencias"></div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="conteiner rodape-conteudo">
+    <p><strong>Mata Fome</strong> — projeto acadêmico demonstrativo. Cadastros ficam salvos apenas neste navegador.</p>
+    <p>Dados: <a href="https://servicodados.ibge.gov.br/api/docs/localidades" target="_blank" rel="noopener">IBGE</a></p>
+  </div>
+</footer>
+
+<script src="comum.js"></script>
+<script src="doador.js"></script>
+</body>
+</html>

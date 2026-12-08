@@ -4,202 +4,126 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Mata Fome — alimento que encontra destino</title>
-  <meta name="description" content="Plataforma que conecta restaurantes, mercados e produtores a ONGs e famílias para distribuir alimentos excedentes.">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-
-<header class="topbar">
-  <div class="container bar">
-    <a href="#inicio" class="brand" aria-label="Mata Fome — início">
+<header class="cabecalho-fixo">
+  <div class="conteiner barra">
+    <a href="#inicio" class="marca" aria-label="Mata Fome — início">
       <img src="logo.png" alt="">
       <span>Mata Fome</span>
     </a>
     <nav>
       <a href="#como-funciona">Como funciona</a>
       <a href="#impacto">Impacto</a>
-      <a href="#cadastro">Cadastro</a>
-      <a href="#solicitar">Solicitar</a>
+      <a href="doador.html">Quero doar</a>
+      <a href="receptor.html">Preciso de alimentos</a>
       <a href="#depoimentos">Depoimentos</a>
     </nav>
   </div>
 </header>
 
 <main>
-  <!-- HERO -->
-  <section class="hero pad" id="inicio">
-    <div class="container hero-grid">
+  <section class="destaque espacamento" id="inicio">
+    <div class="conteiner grade-destaque">
       <div>
-        <p class="eyebrow">Uma rede contra o desperdício</p>
+        <p class="rotulo">Uma rede contra o desperdício</p>
         <h1>O que sobra pode virar <em>esperança.</em></h1>
-        <p class="lede">O Mata Fome conecta restaurantes, mercados e produtores locais a ONGs e famílias cadastradas, para que o alimento excedente chegue à mesa de quem precisa.</p>
-        <div class="actions">
-          <a href="#cadastro" class="btn yellow">Quero doar</a>
-          <a href="#solicitar" class="btn dark">Preciso de alimentos</a>
+        <p class="introducao">O Mata Fome conecta restaurantes, mercados e produtores locais a ONGs e famílias cadastradas, para que o alimento excedente chegue à mesa de quem precisa.</p>
+        <div class="acoes">
+          <a href="doador.html" class="botao amarelo">Quero doar</a>
+          <a href="receptor.html" class="botao escuro">Preciso de alimentos</a>
         </div>
       </div>
-      <figure class="photo">
+      <figure class="foto">
         <img src="voluntarios.jpg" width="795" height="675" alt="Voluntárias separando alimentos frescos para doação em uma feira comunitária">
-        <figcaption><strong id="heroKg">0</strong> kg de alimentos reaproveitados</figcaption>
+        <figcaption><strong id="quilosDestaque">0</strong> kg de alimentos reaproveitados</figcaption>
       </figure>
     </div>
   </section>
-
-  <!-- SOBRE -->
-  <section class="pad soft" id="sobre">
-    <div class="container">
-      <div class="two-col">
+  <section class="espacamento suave" id="sobre">
+    <div class="conteiner">
+      <div class="duas-colunas">
         <h2>Do excedente ao essencial. <em>Sem deixar comida pelo caminho.</em></h2>
-        <p class="muted">Alimentos próprios para consumo acabam descartados enquanto pessoas e instituições enfrentam dificuldades para manter a mesa abastecida. O Mata Fome aproxima esses dois lados com mais organização, agilidade e transparência.</p>
+        <p class="discreto">Alimentos próprios para consumo acabam descartados enquanto pessoas e instituições enfrentam dificuldades para manter a mesa abastecida. O Mata Fome aproxima esses dois lados com mais organização, agilidade e transparência.</p>
       </div>
-      <div class="cards three">
-        <article><span class="num">01</span><h3>Menos desperdício</h3><p>Alimentos excedentes encontram um novo caminho antes de serem descartados.</p></article>
-        <article><span class="num">02</span><h3>Mais conexão</h3><p>Doadores e instituições locais se encontram em um só lugar.</p></article>
-        <article><span class="num">03</span><h3>Mais cuidado</h3><p>Uma rede colaborativa fortalece quem precisa de apoio na comunidade.</p></article>
+      <div class="cartoes tres">
+        <article><span class="numero">01</span><h3>Menos desperdício</h3><p>Alimentos excedentes encontram um novo caminho antes de serem descartados.</p></article>
+        <article><span class="numero">02</span><h3>Mais conexão</h3><p>Doadores e instituições locais se encontram em um só lugar.</p></article>
+        <article><span class="numero">03</span><h3>Mais cuidado</h3><p>Uma rede colaborativa fortalece quem precisa de apoio na comunidade.</p></article>
       </div>
     </div>
   </section>
 
-  <!-- COMO FUNCIONA -->
-  <section class="pad" id="como-funciona">
-    <div class="container">
-      <p class="eyebrow">É simples fazer parte</p>
+  <section class="espacamento" id="como-funciona">
+    <div class="conteiner">
+      <p class="rotulo">É simples fazer parte</p>
       <h2>Um gesto. Três passos. <em>Um novo destino.</em></h2>
-      <div class="cards three">
-        <article><span class="num">Doação</span><h3>Cadastre o excedente</h3><p>Mercados, restaurantes e produtores informam quais alimentos podem compartilhar.</p></article>
-        <article><span class="num">Conexão</span><h3>A rede encontra apoio</h3><p>Instituições e famílias identificam as doações disponíveis na sua cidade.</p></article>
-        <article><span class="num">Entrega</span><h3>Comida chega à mesa</h3><p>Os alimentos são retirados ou entregues e seguem para quem mais precisa.</p></article>
+      <div class="cartoes tres">
+        <article><span class="numero">Doação</span><h3>Cadastre o excedente</h3><p>Mercados, restaurantes e produtores informam quais alimentos podem compartilhar.</p></article>
+        <article><span class="numero">Conexão</span><h3>A rede encontra apoio</h3><p>Instituições e famílias identificam as doações disponíveis na sua cidade.</p></article>
+        <article><span class="numero">Entrega</span><h3>Comida chega à mesa</h3><p>Os alimentos são retirados ou entregues e seguem para quem mais precisa.</p></article>
       </div>
     </div>
   </section>
-
-  <!-- IMPACTO -->
-  <section class="pad dark" id="impacto">
-    <div class="container">
-      <p class="eyebrow">Impacto em movimento</p>
+  <section class="espacamento escuro" id="impacto">
+    <div class="conteiner">
+      <p class="rotulo">Impacto em movimento</p>
       <h2>Quando a gente compartilha, <em>todo mundo ganha.</em></h2>
-      <div class="stats">
-        <div><strong id="statKg">0</strong><small>kg reaproveitados</small></div>
-        <div><strong id="statMeals">0</strong><small>refeições estimadas</small></div>
-        <div><strong id="statPartners">0</strong><small>doadores e instituições</small></div>
-        <div><strong id="statFamilies">0</strong><small>famílias atendidas</small></div>
+      <div class="estatisticas">
+        <div><strong id="quilosImpacto">0</strong><small>kg reaproveitados</small></div>
+        <div><strong id="parceirosImpacto">0</strong><small>doadores e instituições</small></div>
+        <div><strong id="familiasImpacto">0</strong><small>famílias atendidas</small></div>
       </div>
-      <p class="note">Os números são calculados a partir dos cadastros e solicitações salvos neste navegador.</p>
+      <p class="observacao">Os números são calculados a partir dos cadastros e solicitações salvos neste navegador.</p>
     </div>
   </section>
-
-  <!-- CADASTRO -->
-  <section class="pad" id="cadastro">
-    <div class="container">
-      <p class="eyebrow">Doadores e instituições</p>
-      <h2>Faça parte da rede</h2>
-      <div class="tabs">
-        <button class="tab active" data-type="doador">Sou doador</button>
-        <button class="tab" data-type="instituicao">Sou instituição</button>
+  <section class="espacamento" id="participe">
+    <div class="conteiner">
+      <p class="rotulo">Participe</p>
+      <h2>Qual é o seu lado <em>da mesa?</em></h2>
+      <div class="cartoes dois">
+        <article>
+          <span class="numero">Tenho alimentos</span>
+          <h3>Quero doar</h3>
+          <p>Restaurantes, mercados, padarias e produtores cadastram o que sobra e informam quanto têm disponível.</p>
+          <a href="doador.html" class="botao amarelo">Cadastrar doação</a>
+        </article>
+        <article>
+          <span class="numero">Preciso de apoio</span>
+          <h3>Preciso de alimentos</h3>
+          <p>Famílias e instituições pedem ajuda e veem os doadores disponíveis na sua cidade.</p>
+          <a href="receptor.html" class="botao escuro">Solicitar alimentos</a>
+        </article>
       </div>
-      <form id="regForm" class="form" novalidate>
-        <input type="hidden" id="regType" value="doador">
-        <div class="grid">
-          <label>Nome do estabelecimento / instituição
-            <input id="regName" required maxlength="80" placeholder="Ex.: Restaurante Sabor da Terra">
-          </label>
-          <label>Telefone ou e-mail de contato
-            <input id="regContact" required maxlength="80" placeholder="(41) 99999-9999">
-          </label>
-          <label>Estado
-            <select id="regUf" class="uf-select" data-city="regCity" required><option value="">Selecione</option></select>
-          </label>
-          <label>Cidade
-            <select id="regCity" required disabled><option value="">Selecione o estado</option></select>
-          </label>
-          <label class="full">Endereço (rua e número)
-            <input id="regAddress" required maxlength="120" placeholder="Rua das Flores, 123">
-          </label>
-          <label id="kgLabel">Alimentos disponíveis (kg)
-            <input id="regKg" type="number" min="1" max="100000" value="20">
-          </label>
-          <label>Categoria
-            <select id="regCategory">
-              <option>Restaurante</option><option>Supermercado</option><option>Produtor rural</option>
-              <option>Padaria</option><option>ONG / Banco de alimentos</option><option>Outro</option>
-            </select>
-          </label>
-        </div>
-        <button class="btn yellow" type="submit">Cadastrar</button>
-        <p class="msg" id="regMsg" role="status"></p>
-      </form>
-      <h3 class="saved-title">Cadastros salvos neste navegador</h3>
-      <div id="savedList" class="cards matches"></div>
     </div>
   </section>
-
-  <!-- SOLICITAR -->
-  <section class="pad soft" id="solicitar">
-    <div class="container">
-      <p class="eyebrow">Para quem precisa</p>
-      <h2>Solicitar doações</h2>
-      <p class="muted lede">Famílias e instituições cadastradas podem pedir alimentos. Mostramos os doadores disponíveis na sua cidade.</p>
-      <form id="reqForm" class="form" novalidate>
-        <div class="grid">
-          <label>Nome do responsável
-            <input id="reqName" required maxlength="80">
-          </label>
-          <label>Telefone para contato
-            <input id="reqPhone" required maxlength="30" placeholder="(41) 99999-9999">
-          </label>
-          <label>Estado
-            <select id="reqUf" class="uf-select" data-city="reqCity" required><option value="">Selecione</option></select>
-          </label>
-          <label>Cidade
-            <select id="reqCity" required disabled><option value="">Selecione o estado</option></select>
-          </label>
-          <label class="full">Endereço (rua e número)
-            <input id="reqAddress" required maxlength="120" placeholder="Rua das Flores, 123">
-          </label>
-          <label>Pessoas na família / atendidas
-            <input id="reqPeople" type="number" min="1" max="10000" value="4">
-          </label>
-          <label>Tipo de alimento
-            <input id="reqFood" list="foodList" maxlength="60" placeholder="Ex.: arroz, feijão, leite...">
-            <datalist id="foodList"></datalist>
-          </label>
-        </div>
-        <button class="btn yellow" type="submit">Enviar solicitação</button>
-        <p class="msg" id="reqMsg" role="status"></p>
-      </form>
-      <div id="matches" class="cards matches"></div>
-      <h3 class="saved-title">Solicitações salvas neste navegador</h3>
-      <div id="requestList" class="cards matches"></div>
-    </div>
-  </section>
-
-  <!-- DEPOIMENTOS -->
-  <section class="pad" id="depoimentos">
-    <div class="container">
-      <p class="eyebrow">Quem já participa</p>
+  <section class="espacamento suave" id="depoimentos">
+    <div class="conteiner">
+      <p class="rotulo">Quem já participa</p>
       <h2>Depoimentos</h2>
-      <div class="carousel" aria-live="polite">
-        <blockquote id="tQuote"></blockquote>
-        <cite id="tAuthor"></cite>
+      <div class="carrossel" aria-live="polite">
+        <blockquote id="textoDepoimento"></blockquote>
+        <cite id="autorDepoimento"></cite>
       </div>
-      <div class="dots" id="tDots"></div>
-      <p class="note">Depoimentos ilustrativos para demonstração do projeto.</p>
+      <div class="pontos" id="pontosDepoimentos"></div>
+      <p class="observacao">Depoimentos ilustrativos para demonstração do projeto.</p>
     </div>
   </section>
 
 </main>
 
 <footer>
-  <div class="container foot">
+  <div class="conteiner rodape-conteudo">
     <p><strong>Mata Fome</strong> — projeto acadêmico demonstrativo. Cadastros ficam salvos apenas neste navegador.</p>
     <p>
       Dados: <a href="https://servicodados.ibge.gov.br/api/docs/localidades" target="_blank" rel="noopener">IBGE</a> ·
-      <a href="https://world.openfoodfacts.org" target="_blank" rel="noopener">Open Food Facts</a> ·
       Foto ilustrativa: <a href="https://sandiegofoodbank.org/" target="_blank" rel="noopener">San Diego Food Bank</a>
     </p>
   </div>
 </footer>
 
+<script src="comum.js"></script>
 <script src="script.js"></script>
 </body>
 </html>
